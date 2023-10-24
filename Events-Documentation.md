@@ -1,12 +1,12 @@
-# Nearby events API Documentation
+# Events API Documentation
 
 ## Introduction
 
-Welcome to the Task Manager API documentation. This API allows you to create, read, update, and delete tasks. It is designed to help you manage your to-do list efficiently.
+This API allows you to create, read, update, and delete events.
 
 ## Base URL
 
-The base URL for this API is **https://HOSTURL/functions/eventsAround**.
+The base URL for this API is **https://HOSTURL/classes/events**.
 
 ## Authentication
 
@@ -18,7 +18,6 @@ Include your API key in the request header as follows:
 Content-Type: application/json
 X-Parse-Application-Id: APPID
 X-Parse-REST-API-Key: RESTID
-X-Parse-Session-Token: USERTOKEN
 ```
 
 ## Endpoints
